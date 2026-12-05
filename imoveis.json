@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-04",
+  "atualizado_em": "2026-12-05",
   "fontes_consultadas": [
     "ABC Imóvel",
     "QuintoAndar",
@@ -8,6 +8,35 @@
   ],
   "observacao": "Anúncios indisponíveis, com palavras como dívida, financiamento, retomado, sobrado, geminada ou condomínio são removidos automaticamente. Confirme preço e situação com o anunciante.",
   "imoveis": [
+    {
+      "id": "quinto-895912898",
+      "cidade": "Mauá",
+      "bairro": "Alto da Boa Vista",
+      "preco": 350000,
+      "quartos": 3,
+      "vagas": 1,
+      "area": 125,
+      "tipo": "Casa (confirmar tipo)",
+      "extras": "Casa mobiliada com três quartos e varanda para comprar.",
+      "fonte": "QuintoAndar",
+      "url": "https://www.quintoandar.com.br/imovel/895912898/comprar",
+      "link_direto": true,
+      "anuncio_data": null,
+      "imagem": "https://www.quintoandar.com.br/img/800x600/original895912898-48.236550682866806IMG0730.jpeg",
+      "localizacao": "media",
+      "nota_local": "Bairro residencial; confirme topografia e entorno.",
+      "ids": [
+        "quinto-895912898",
+        "quinto-895912898",
+        "quinto-895912898"
+      ],
+      "outras": [],
+      "dist_cofap": 4.4,
+      "estacao": "Mauá",
+      "dist_estacao": 2.5,
+      "tipo_estacao": "Trem",
+      "primeira_vez": "2026-12-05"
+    },
     {
       "id": "quinto-895629831",
       "cidade": "Mauá",
@@ -28,7 +57,6 @@
       "ids": [
         "quinto-895629831",
         "quinto-895629831",
-        "quinto-895629831",
         "quinto-895629831"
       ],
       "outras": [],
@@ -37,6 +65,33 @@
       "dist_estacao": 2.9,
       "tipo_estacao": "Trem",
       "primeira_vez": "2000-01-01"
+    },
+    {
+      "id": "quinto-895911899",
+      "cidade": "Mauá",
+      "bairro": "Jardim Canada",
+      "preco": 250000,
+      "quartos": 5,
+      "vagas": 2,
+      "area": 187,
+      "tipo": "Casa (confirmar tipo)",
+      "extras": "Casa mobiliada de 5 quartos no Jardim Canada para comprar.",
+      "fonte": "QuintoAndar",
+      "url": "https://www.quintoandar.com.br/imovel/895911899/comprar",
+      "link_direto": true,
+      "anuncio_data": null,
+      "imagem": "https://www.quintoandar.com.br/img/800x600/original895911899-105.52271055345619IMG0684.jpeg",
+      "localizacao": "media",
+      "nota_local": "Bairro residencial; confirme topografia e entorno.",
+      "ids": [
+        "quinto-895911899"
+      ],
+      "outras": [],
+      "dist_cofap": 7.4,
+      "estacao": "Guapituba",
+      "dist_estacao": 3.7,
+      "tipo_estacao": "Trem",
+      "primeira_vez": "2026-12-05"
     },
     {
       "id": "quinto-895781380",
@@ -56,7 +111,6 @@
       "localizacao": "media",
       "nota_local": "Bairro residencial; confirme topografia e entorno.",
       "ids": [
-        "quinto-895781380",
         "quinto-895781380",
         "quinto-895781380",
         "quinto-895781380",
@@ -84,7 +138,7 @@
       "fonte": "SP Imóvel",
       "url": "https://www.spimovel.com.br/imovel/casa-terrea-venda-300mil-ate-350mil-2quartos-3vagas-117m2-jardim-itapark-velho-maua-sao-paulo-sp/4276280/",
       "link_direto": true,
-      "anuncio_data": "2026-12-03",
+      "anuncio_data": "2026-12-04",
       "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/1/Interno/3495/Imovel/4276280/E_1-338eb57dc3a28e07eee2a8cf90c907f4.jpg",
       "localizacao": "atencao",
       "nota_local": "Região periférica ou com ruas em morro.",
@@ -93,29 +147,6 @@
       ],
       "outras": [],
       "primeira_vez": "2026-11-29"
-    },
-    {
-      "id": "quinto-895732146",
-      "cidade": "Mauá",
-      "bairro": "Jardim Itapark Velho",
-      "preco": 340000,
-      "quartos": 2,
-      "vagas": 2,
-      "area": 282,
-      "tipo": "Casa (confirmar tipo)",
-      "extras": "",
-      "fonte": "QuintoAndar",
-      "url": "https://www.quintoandar.com.br/imovel/895732146/comprar",
-      "link_direto": true,
-      "anuncio_data": null,
-      "imagem": "https://www.quintoandar.com.br/img/800x600/original895732146-828.72028370514444d902028-6c6b-4aa7-b309-b9739eae2d55-LEAD3P-3a58149e-42f4-48cd-aae7-d710250fce24.jpeg",
-      "localizacao": "atencao",
-      "nota_local": "Região periférica ou com ruas em morro.",
-      "ids": [
-        "quinto-895732146"
-      ],
-      "outras": [],
-      "primeira_vez": "2000-01-01"
     },
     {
       "id": "quinto-895891330",
@@ -135,7 +166,6 @@
       "localizacao": "media",
       "nota_local": "Bairro residencial; confirme topografia e entorno.",
       "ids": [
-        "quinto-895891330",
         "quinto-895891330",
         "quinto-895891330",
         "quinto-895891330"
@@ -166,7 +196,6 @@
       "nota_local": "Bairro residencial; confirme topografia e entorno.",
       "ids": [
         "quinto-895732153",
-        "quinto-895732153",
         "quinto-895732153"
       ],
       "outras": [],
@@ -194,7 +223,6 @@
       "localizacao": "media",
       "nota_local": "Bairro residencial; confirme topografia e entorno.",
       "ids": [
-        "quinto-895732014",
         "quinto-895732014",
         "quinto-895732014"
       ],
@@ -255,7 +283,6 @@
       "nota_local": "Região periférica ou com ruas em morro.",
       "ids": [
         "quinto-895782840",
-        "quinto-895782840",
         "quinto-895782840"
       ],
       "outras": [],
@@ -310,7 +337,6 @@
       "localizacao": "media",
       "nota_local": "Bairro residencial; confirme topografia e entorno.",
       "ids": [
-        "quinto-895832454",
         "quinto-895832454",
         "quinto-895832454",
         "quinto-895832454",
@@ -431,64 +457,6 @@
       "primeira_vez": "2000-01-01"
     },
     {
-      "id": "quinto-895886988",
-      "cidade": "Santo André",
-      "bairro": "Condomínio Maracanã",
-      "preco": 335000,
-      "quartos": 2,
-      "vagas": 1,
-      "area": 127,
-      "tipo": "Casa (confirmar tipo)",
-      "extras": "",
-      "fonte": "QuintoAndar",
-      "url": "https://www.quintoandar.com.br/imovel/895886988/comprar",
-      "link_direto": true,
-      "anuncio_data": null,
-      "imagem": "https://www.quintoandar.com.br/img/800x600/original895886988-965.69361326711528fa0c3f9-6827-4c80-b388-2e9780e4be00-LEAD3P-dac9eda6-6a47-41d9-8746-f6c7472cdaa9.jpg",
-      "localizacao": "media",
-      "nota_local": "Bairro residencial; confirme topografia e entorno.",
-      "ids": [
-        "quinto-895886988",
-        "quinto-895886988",
-        "quinto-895886988",
-        "quinto-895886988",
-        "quinto-895886988"
-      ],
-      "outras": [],
-      "dist_cofap": 4.0,
-      "estacao": "Mauá",
-      "dist_estacao": 4.4,
-      "tipo_estacao": "Trem",
-      "primeira_vez": "2026-11-26"
-    },
-    {
-      "id": "sp-3770267",
-      "cidade": "Santo André",
-      "bairro": "Jardim Cristiane",
-      "preco": 360000,
-      "quartos": 2,
-      "vagas": 2,
-      "area": 102,
-      "tipo": "Térrea",
-      "extras": "SP Imóvel | Casa Térrea, 2 Quartos à Venda, Jardim Cristiane, Santo André, 102 m² por R$ 360.000,00. Confira! Ótima Oportunidade!",
-      "fonte": "SP Imóvel",
-      "url": "https://www.spimovel.com.br/imovel/casa-terrea-venda-350mil-ate-400mil-2quartos-2vagas-102m2-jardim-cristiane-santo-andre-sao-paulo-sp/3770267/",
-      "link_direto": true,
-      "anuncio_data": "2026-12-02",
-      "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/1/Interno/5597/Imovel/3770267/E_1-FAOdl0NXnrRgGfIJV7dVorEZUXkD4enz.jpg",
-      "localizacao": "atencao",
-      "nota_local": "Região periférica ou com ruas em morro.",
-      "ids": [
-        "sp-3770267"
-      ],
-      "outras": [],
-      "dist_cofap": 5.1,
-      "estacao": "Estação Santo André-Prefeito Celso Daniel",
-      "dist_estacao": 3.8,
-      "tipo_estacao": "Trem",
-      "primeira_vez": "2026-12-03"
-    },
-    {
       "id": "quinto-895499448",
       "cidade": "Santo André",
       "bairro": "Jardim Irene",
@@ -540,12 +508,27 @@
       "nota_local": "Bairro consolidado e bem servido.",
       "ids": [
         "sp-4339274",
-        "sp-4343067"
+        "sp-4342915",
+        "sp-4343067",
+        "sp-4343244",
+        "sp-4343395"
       ],
       "outras": [
         {
           "fonte": "SP Imóvel",
+          "url": "https://www.spimovel.com.br/imovel/casa-terrea-venda-300mil-ate-350mil-2quartos-1vaga-135m2-jardim-irene-santo-andre-sao-paulo-sp/4342915/"
+        },
+        {
+          "fonte": "SP Imóvel",
           "url": "https://www.spimovel.com.br/imovel/casa-terrea-venda-300mil-ate-350mil-2quartos-1vaga-135m2-jardim-irene-santo-andre-sao-paulo-sp/4343067/"
+        },
+        {
+          "fonte": "SP Imóvel",
+          "url": "https://www.spimovel.com.br/imovel/casa-terrea-venda-300mil-ate-350mil-2quartos-1vaga-135m2-jardim-irene-santo-andre-sao-paulo-sp/4343244/"
+        },
+        {
+          "fonte": "SP Imóvel",
+          "url": "https://www.spimovel.com.br/imovel/casa-terrea-venda-300mil-ate-350mil-2quartos-1vaga-135m2-jardim-irene-santo-andre-sao-paulo-sp/4343395/"
         }
       ],
       "dist_cofap": 5.9,
@@ -582,7 +565,7 @@
       "primeira_vez": "2026-11-16"
     },
     {
-      "id": "sp-4576238",
+      "id": "abc-4576238",
       "cidade": "Santo André",
       "bairro": "Jardim Irene",
       "preco": 350000,
@@ -590,23 +573,23 @@
       "vagas": 2,
       "area": null,
       "tipo": "Térrea",
-      "extras": "SP Imóvel | Casa Térrea, 2 Quartos à Venda, Jardim Irene, Santo André,  por R$ 350.000,00. Confira! Ótima Oportunidade!",
-      "fonte": "SP Imóvel",
-      "url": "https://www.spimovel.com.br/imovel/casa-terrea-venda-300mil-ate-350mil-2quartos-2vagas-jardim-irene-santo-andre-sao-paulo-sp/4576238/",
+      "extras": "ABC Imóvel | Casa Térrea, 2 Quartos à Venda, Jardim Irene, Santo André,  por R$ 350.000,00. Ref.V6582 Confira! Ótima Oportunidade!",
+      "fonte": "ABC Imóvel",
+      "url": "https://www.abcimovel.com.br/imovel/casa-terrea-venda-300mil-ate-350mil-2quartos-2vagas-jardim-irene-santo-andre-grande-abc-sao-paulo-sp/4576238/",
       "link_direto": true,
       "anuncio_data": "2026-11-30",
       "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/1/Interno/3034/Imovel/4576238/E_1-20261107T0952040300-409305522.jpg",
       "localizacao": "boa",
       "nota_local": "Bairro consolidado e bem servido.",
       "ids": [
-        "sp-4576238"
+        "abc-4576238"
       ],
       "outras": [],
       "dist_cofap": 5.9,
       "estacao": "Guapituba",
       "dist_estacao": 6.2,
       "tipo_estacao": "Trem",
-      "primeira_vez": "2026-11-30"
+      "primeira_vez": "2026-12-05"
     },
     {
       "id": "quinto-895710564",
@@ -626,7 +609,6 @@
       "localizacao": "boa",
       "nota_local": "Bairro consolidado e bem servido.",
       "ids": [
-        "quinto-895710564",
         "quinto-895710564",
         "quinto-895710564"
       ],
@@ -656,6 +638,7 @@
       "nota_local": "Bairro residencial; confirme topografia e entorno.",
       "ids": [
         "quinto-895583492",
+        "quinto-895583492",
         "quinto-895583492"
       ],
       "outras": [],
@@ -683,6 +666,7 @@
       "localizacao": "media",
       "nota_local": "Bairro residencial; confirme topografia e entorno.",
       "ids": [
+        "quinto-894728185",
         "quinto-894728185"
       ],
       "outras": [],
@@ -831,6 +815,43 @@
       "dist_estacao": 2.9,
       "tipo_estacao": "Trem",
       "primeira_vez": "2026-11-24"
+    },
+    {
+      "id": "quinto-894098013",
+      "cidade": "Santo André",
+      "bairro": "Parque João Ramalho",
+      "preco": 299000,
+      "quartos": 2,
+      "vagas": 1,
+      "area": 100,
+      "tipo": "Casa (confirmar tipo)",
+      "extras": "Comprar casa no Parque João Ramalho com 2 quartos.",
+      "fonte": "QuintoAndar",
+      "url": "https://www.quintoandar.com.br/imovel/894098013/comprar",
+      "link_direto": true,
+      "anuncio_data": null,
+      "imagem": "https://www.quintoandar.com.br/img/800x600/original894098013-834.9376654892665DSC0062.jpg",
+      "localizacao": "media",
+      "nota_local": "Bairro residencial; confirme topografia e entorno.",
+      "ids": [
+        "quinto-894098013",
+        "quinto-894098013",
+        "quinto-895633302",
+        "quinto-895633302",
+        "quinto-895633302",
+        "quinto-895633302"
+      ],
+      "outras": [
+        {
+          "fonte": "QuintoAndar",
+          "url": "https://www.quintoandar.com.br/imovel/895633302/comprar"
+        }
+      ],
+      "dist_cofap": 1.9,
+      "estacao": "Prefeito Celso Daniel - Santo André",
+      "dist_estacao": 2.2,
+      "tipo_estacao": "Trem",
+      "primeira_vez": "2026-12-05"
     },
     {
       "id": "quinto-895887886",
@@ -1066,6 +1087,7 @@
       "localizacao": "atencao",
       "nota_local": "Região periférica ou com ruas em morro.",
       "ids": [
+        "quinto-895773572",
         "quinto-895773572"
       ],
       "outras": [],
@@ -1125,6 +1147,7 @@
         "quinto-895730041",
         "quinto-895730041",
         "quinto-895730041",
+        "quinto-895730041",
         "quinto-895730041"
       ],
       "outras": [],
@@ -1133,33 +1156,6 @@
       "dist_estacao": 6.3,
       "tipo_estacao": "Trem",
       "primeira_vez": "2000-01-01"
-    },
-    {
-      "id": "quinto-894754677",
-      "cidade": "Santo André",
-      "bairro": "Utinga",
-      "preco": 344999,
-      "quartos": 3,
-      "vagas": 1,
-      "area": 95,
-      "tipo": "Casa (confirmar tipo)",
-      "extras": "Casa em Utinga com 3 quartos e quintal, ideal para comprar e ter animais.",
-      "fonte": "QuintoAndar",
-      "url": "https://www.quintoandar.com.br/imovel/894754677/comprar",
-      "link_direto": true,
-      "anuncio_data": null,
-      "imagem": "https://www.quintoandar.com.br/img/800x600/original894754677-219.31800206578222IMG4254.jpeg",
-      "localizacao": "boa",
-      "nota_local": "Bairro consolidado e bem servido.",
-      "ids": [
-        "quinto-894754677"
-      ],
-      "outras": [],
-      "dist_cofap": 6.3,
-      "estacao": "Utinga",
-      "dist_estacao": 0.0,
-      "tipo_estacao": "Trem",
-      "primeira_vez": "2026-12-04"
     },
     {
       "id": "quinto-894966375",
@@ -1234,6 +1230,7 @@
       "localizacao": "boa",
       "nota_local": "Bairro consolidado e bem servido.",
       "ids": [
+        "quinto-895499467",
         "quinto-895499467",
         "quinto-895499467"
       ],
@@ -1380,7 +1377,6 @@
       "nota_local": "Bairro residencial; confirme topografia e entorno.",
       "ids": [
         "quinto-893770810",
-        "quinto-893770810",
         "quinto-893770810"
       ],
       "outras": [],
@@ -1422,33 +1418,6 @@
       "dist_estacao": 2.7,
       "tipo_estacao": "Trem",
       "primeira_vez": "2000-01-01"
-    },
-    {
-      "id": "abc-4348711",
-      "cidade": "Santo André",
-      "bairro": "Vila Palmares",
-      "preco": 300000,
-      "quartos": 2,
-      "vagas": 1,
-      "area": 106,
-      "tipo": "Térrea",
-      "extras": "ABC Imóvel | Casa Térrea, 2 Quartos à Venda, Vila Palmares, Santo André, 106 m² por R$ 300.000,00. Ref.131157 Confira! Ótima Oportunidade!",
-      "fonte": "ABC Imóvel",
-      "url": "https://www.abcimovel.com.br/imovel/casa-terrea-venda-250mil-ate-300mil-2quartos-1vaga-106m2-vila-palmares-santo-andre-grande-abc-sao-paulo-sp/4348711/",
-      "link_direto": true,
-      "anuncio_data": "2026-07-15",
-      "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/1/Interno/4371/Imovel/4348711/E_1-.jpg",
-      "localizacao": "boa",
-      "nota_local": "Bairro consolidado e bem servido.",
-      "ids": [
-        "abc-4348711"
-      ],
-      "outras": [],
-      "dist_cofap": 7.0,
-      "estacao": "Prefeito Saladino",
-      "dist_estacao": 2.7,
-      "tipo_estacao": "Trem",
-      "primeira_vez": "2026-12-04"
     },
     {
       "id": "quinto-895795013",
@@ -1527,7 +1496,6 @@
       "nota_local": "Região periférica ou com ruas em morro.",
       "ids": [
         "quinto-893810066",
-        "quinto-893810066",
         "quinto-893810066"
       ],
       "outras": [],
@@ -1555,7 +1523,6 @@
       "localizacao": "atencao",
       "nota_local": "Região periférica ou com ruas em morro.",
       "ids": [
-        "quinto-895589322",
         "quinto-895589322",
         "quinto-895589322"
       ],
@@ -1590,7 +1557,6 @@
         "quinto-895691513",
         "quinto-895691513",
         "quinto-895691513",
-        "quinto-895691513",
         "quinto-895691513"
       ],
       "outras": [],
@@ -1619,7 +1585,6 @@
       "nota_local": "Região periférica ou com ruas em morro.",
       "ids": [
         "quinto-895629498",
-        "quinto-895629498",
         "quinto-895629498"
       ],
       "outras": [],
@@ -1647,7 +1612,6 @@
       "localizacao": "atencao",
       "nota_local": "Região periférica ou com ruas em morro.",
       "ids": [
-        "quinto-895610891",
         "quinto-895610891",
         "quinto-895610891"
       ],
@@ -1678,7 +1642,6 @@
       "ids": [
         "quinto-894786722",
         "quinto-894786722",
-        "quinto-894786722",
         "quinto-894786722"
       ],
       "outras": [],
@@ -1706,7 +1669,6 @@
       "localizacao": "atencao",
       "nota_local": "Região periférica ou com ruas em morro.",
       "ids": [
-        "quinto-895263071",
         "quinto-895263071"
       ],
       "outras": [],
@@ -2137,33 +2099,6 @@
       "primeira_vez": "2026-11-04"
     },
     {
-      "id": "quinto-895392063",
-      "cidade": "São Bernardo do Campo",
-      "bairro": "Cooperativa",
-      "preco": 339000,
-      "quartos": 2,
-      "vagas": 1,
-      "area": 155,
-      "tipo": "Casa (confirmar tipo)",
-      "extras": "Comprar casa na Cooperativa: 2 quartos, aceita pets.",
-      "fonte": "QuintoAndar",
-      "url": "https://www.quintoandar.com.br/imovel/895392063/comprar",
-      "link_direto": true,
-      "anuncio_data": null,
-      "imagem": "https://www.quintoandar.com.br/img/800x600/original895392063-82.58420703509506juquia01.JPG",
-      "localizacao": "media",
-      "nota_local": "Bairro residencial; confirme topografia e entorno.",
-      "ids": [
-        "quinto-895392063"
-      ],
-      "outras": [],
-      "dist_cofap": 13.2,
-      "estacao": "Autódromo",
-      "dist_estacao": 9.6,
-      "tipo_estacao": "Trem",
-      "primeira_vez": "2026-11-11"
-    },
-    {
       "id": "quinto-895802922",
       "cidade": "São Bernardo do Campo",
       "bairro": "Ferrazópolis",
@@ -2274,29 +2209,6 @@
       "primeira_vez": "2026-11-04"
     },
     {
-      "id": "quinto-895407525",
-      "cidade": "São Bernardo do Campo",
-      "bairro": "Jardim Cipreste",
-      "preco": 335500,
-      "quartos": 2,
-      "vagas": 1,
-      "area": 89,
-      "tipo": "Casa (confirmar tipo)",
-      "extras": "Comprar casa com 2 quartos.",
-      "fonte": "QuintoAndar",
-      "url": "https://www.quintoandar.com.br/imovel/895407525/comprar",
-      "link_direto": true,
-      "anuncio_data": null,
-      "imagem": "https://www.quintoandar.com.br/img/800x600/original895407525-219.8739119316071REN3726.jpg",
-      "localizacao": "media",
-      "nota_local": "Bairro residencial; confirme topografia e entorno.",
-      "ids": [
-        "quinto-895407525"
-      ],
-      "outras": [],
-      "primeira_vez": "2026-12-03"
-    },
-    {
       "id": "quinto-895670303",
       "cidade": "São Bernardo do Campo",
       "bairro": "Jardim Ipe",
@@ -2374,7 +2286,7 @@
       "id": "quinto-895878172",
       "cidade": "São Bernardo do Campo",
       "bairro": "Jardim Nascimento",
-      "preco": 280000,
+      "preco": 264000,
       "quartos": 3,
       "vagas": 2,
       "area": 50,
@@ -2388,6 +2300,7 @@
       "localizacao": "media",
       "nota_local": "Bairro residencial; confirme topografia e entorno.",
       "ids": [
+        "quinto-895878172",
         "quinto-895878172",
         "quinto-895878172"
       ],
@@ -2412,6 +2325,7 @@
       "localizacao": "media",
       "nota_local": "Bairro residencial; confirme topografia e entorno.",
       "ids": [
+        "quinto-895896993",
         "quinto-895896993"
       ],
       "outras": [],
@@ -2731,6 +2645,33 @@
       "primeira_vez": "2026-11-29"
     },
     {
+      "id": "sp-4580963",
+      "cidade": "São Bernardo do Campo",
+      "bairro": "Rudge Ramos",
+      "preco": 300000,
+      "quartos": 2,
+      "vagas": 2,
+      "area": 96,
+      "tipo": "Térrea",
+      "extras": "SP Imóvel | Casa Térrea, 2 Quartos à Venda, Rudge Ramos, São Bernardo do Campo, 96 m² por R$ 300.000,00. Confira! Ótima Oportunidade!",
+      "fonte": "SP Imóvel",
+      "url": "https://www.spimovel.com.br/imovel/casa-terrea-venda-250mil-ate-300mil-2quartos-2vagas-96m2-rudge-ramos-sao-bernardo-do-campo-sao-paulo-sp/4580963/",
+      "link_direto": true,
+      "anuncio_data": "2026-12-05",
+      "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/1/Interno/4371/Imovel/4580963/E_1-.jpg",
+      "localizacao": "atencao",
+      "nota_local": "Região periférica ou com ruas em morro.",
+      "ids": [
+        "sp-4580963"
+      ],
+      "outras": [],
+      "dist_cofap": 7.8,
+      "estacao": "Prefeito Saladino",
+      "dist_estacao": 4.0,
+      "tipo_estacao": "Trem",
+      "primeira_vez": "2026-12-05"
+    },
+    {
       "id": "quinto-895106697",
       "cidade": "São Bernardo do Campo",
       "bairro": "Santa Terezinha",
@@ -2964,8 +2905,8 @@
       "fonte": "SP Imóvel",
       "url": "https://www.spimovel.com.br/imovel/casa-terrea-venda-210mil-ate-250mil-2quartos-2vagas-60m2-cidade-tiradentes-sao-paulo-sp/4559715/",
       "link_direto": true,
-      "anuncio_data": "2026-12-04",
-      "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/3/Interno/8871/Imovel/4559715/E_20261106220201_whatsapp-image-2026-11-03-at-15.45.53.jpg",
+      "anuncio_data": "2026-12-05",
+      "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/3/Interno/8871/Imovel/4559715/E_20261106220156_whatsapp-image-2026-11-03-at-15.45.58.jpg",
       "localizacao": "atencao",
       "nota_local": "Região periférica ou com ruas em morro.",
       "ids": [
@@ -3018,8 +2959,8 @@
       "fonte": "SP Imóvel",
       "url": "https://www.spimovel.com.br/imovel/casa-terrea-venda-250mil-ate-300mil-2quartos-2vagas-125m2-cidade-tiradentes-sao-paulo-sp/4503050/",
       "link_direto": true,
-      "anuncio_data": "2026-12-04",
-      "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/3/Interno/8871/Imovel/4503050/E_20260818163218_whatsapp-image-2026-08-18-at-13.30.09.jpg",
+      "anuncio_data": "2026-12-05",
+      "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/3/Interno/8871/Imovel/4503050/E_20260818163232_whatsapp-image-2026-08-18-at-13.30.11-1.jpg",
       "localizacao": "atencao",
       "nota_local": "Região periférica ou com ruas em morro.",
       "ids": [
@@ -3050,6 +2991,7 @@
       "localizacao": "atencao",
       "nota_local": "Região periférica ou com ruas em morro.",
       "ids": [
+        "quinto-895664179",
         "quinto-895664179"
       ],
       "outras": [],
@@ -3058,6 +3000,33 @@
       "dist_estacao": 3.2,
       "tipo_estacao": "Trem",
       "primeira_vez": "2026-11-12"
+    },
+    {
+      "id": "quinto-895897955",
+      "cidade": "São Paulo",
+      "bairro": "Cidade Tiradentes",
+      "preco": 310000,
+      "quartos": 5,
+      "vagas": 2,
+      "area": 135,
+      "tipo": "Casa (confirmar tipo)",
+      "extras": "Casa com cinco quartos em Cidade Tiradentes para comprar.",
+      "fonte": "QuintoAndar",
+      "url": "https://www.quintoandar.com.br/imovel/895897955/comprar",
+      "link_direto": true,
+      "anuncio_data": null,
+      "imagem": "https://www.quintoandar.com.br/img/800x600/original895897955-683.5356160535401RAY7400.jpg",
+      "localizacao": "atencao",
+      "nota_local": "Região periférica ou com ruas em morro.",
+      "ids": [
+        "quinto-895897955"
+      ],
+      "outras": [],
+      "dist_cofap": 12.8,
+      "estacao": "Antonio Gianetti Neto",
+      "dist_estacao": 3.2,
+      "tipo_estacao": "Trem",
+      "primeira_vez": "2026-12-05"
     },
     {
       "id": "quinto-895838814",
@@ -3077,6 +3046,7 @@
       "localizacao": "media",
       "nota_local": "Bairro residencial; confirme topografia e entorno.",
       "ids": [
+        "quinto-895838814",
         "quinto-895838814"
       ],
       "outras": [],
@@ -3126,7 +3096,7 @@
       "fonte": "SP Imóvel",
       "url": "https://www.spimovel.com.br/imovel/casa-terrea-venda-250mil-ate-300mil-2quartos-2vagas-80m2-furnas-sao-paulo-sp/4372447/",
       "link_direto": true,
-      "anuncio_data": "2026-12-03",
+      "anuncio_data": "2026-12-04",
       "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/4/Interno/58/Imovel/4372447/E_1-19233_i9Ki3Z_1923369a7287149630.jpg",
       "localizacao": "media",
       "nota_local": "Bairro residencial; confirme topografia e entorno.",
@@ -3139,6 +3109,33 @@
       "dist_estacao": 4.2,
       "tipo_estacao": "Metrô",
       "primeira_vez": "2026-12-02"
+    },
+    {
+      "id": "quinto-895617050",
+      "cidade": "São Paulo",
+      "bairro": "Gleba do Pêssego",
+      "preco": 308511,
+      "quartos": 3,
+      "vagas": 2,
+      "area": 96,
+      "tipo": "Casa (confirmar tipo)",
+      "extras": "Casa com 3 quartos na Gleba do Pêssego para comprar.",
+      "fonte": "QuintoAndar",
+      "url": "https://www.quintoandar.com.br/imovel/895617050/comprar",
+      "link_direto": true,
+      "anuncio_data": null,
+      "imagem": "https://www.quintoandar.com.br/img/800x600/original895617050-453.318392516981IMG4501.JPG",
+      "localizacao": "media",
+      "nota_local": "Bairro residencial; confirme topografia e entorno.",
+      "ids": [
+        "quinto-895617050"
+      ],
+      "outras": [],
+      "dist_cofap": 11.1,
+      "estacao": "Dom Bosco",
+      "dist_estacao": 3.6,
+      "tipo_estacao": "Trem",
+      "primeira_vez": "2026-12-05"
     },
     {
       "id": "sp-4504016",
@@ -3168,33 +3165,6 @@
       "primeira_vez": "2026-11-29"
     },
     {
-      "id": "sp-4487204",
-      "cidade": "São Paulo",
-      "bairro": "Guaianases",
-      "preco": 299000,
-      "quartos": 3,
-      "vagas": 1,
-      "area": 90,
-      "tipo": "Térrea",
-      "extras": "SP Imóvel | Casa Térrea, 3 Quartos à Venda, Guaianases, São Paulo, 90 m² por R$ 299.000,00. Confira! Ótima Oportunidade!",
-      "fonte": "SP Imóvel",
-      "url": "https://www.spimovel.com.br/imovel/casa-terrea-venda-250mil-ate-300mil-3quartos-1vaga-90m2-guaianases-sao-paulo-sp/4487204/",
-      "link_direto": true,
-      "anuncio_data": "2026-12-03",
-      "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/3/Interno/10494/Imovel/4487204/E_1-2a8af07ded5db1d0dd05862811626a1e.jpg",
-      "localizacao": "atencao",
-      "nota_local": "Região periférica ou com ruas em morro.",
-      "ids": [
-        "sp-4487204"
-      ],
-      "outras": [],
-      "dist_cofap": 14.4,
-      "estacao": "Guaianases",
-      "dist_estacao": 1.4,
-      "tipo_estacao": "Trem",
-      "primeira_vez": "2026-12-04"
-    },
-    {
       "id": "quinto-893272996",
       "cidade": "São Paulo",
       "bairro": "Itaim Paulista",
@@ -3220,6 +3190,33 @@
       "dist_estacao": 0.9,
       "tipo_estacao": "Trem",
       "primeira_vez": "2026-11-05"
+    },
+    {
+      "id": "sp-4363902",
+      "cidade": "São Paulo",
+      "bairro": "Itaquera",
+      "preco": 340000,
+      "quartos": 3,
+      "vagas": 3,
+      "area": null,
+      "tipo": "Térrea",
+      "extras": "SP Imóvel | Casa Térrea, 3 Quartos à Venda, Itaquera, São Paulo,  por R$ 340.000,00. Confira! Ótima Oportunidade!",
+      "fonte": "SP Imóvel",
+      "url": "https://www.spimovel.com.br/imovel/casa-terrea-venda-300mil-ate-350mil-3quartos-3vagas-itaquera-sao-paulo-sp/4363902/",
+      "link_direto": true,
+      "anuncio_data": "2026-11-30",
+      "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/3/Interno/3753/Imovel/4363902/E_20260220175944_whatsapp-image-2026-02-20-at-14.46.14.jpg",
+      "localizacao": "atencao",
+      "nota_local": "Região periférica ou com ruas em morro.",
+      "ids": [
+        "sp-4363902"
+      ],
+      "outras": [],
+      "dist_cofap": 12.8,
+      "estacao": "Corinthians-Itaquera",
+      "dist_estacao": 0.0,
+      "tipo_estacao": "Metrô",
+      "primeira_vez": "2026-12-05"
     },
     {
       "id": "zl-3647705",
@@ -3308,6 +3305,7 @@
       "localizacao": "media",
       "nota_local": "Bairro residencial; confirme topografia e entorno.",
       "ids": [
+        "quinto-895418436",
         "quinto-895418436"
       ],
       "outras": [],
@@ -3565,29 +3563,6 @@
       "primeira_vez": "2000-01-01"
     },
     {
-      "id": "quinto-895439108",
-      "cidade": "São Paulo",
-      "bairro": "Jardim Santana",
-      "preco": 350000,
-      "quartos": 4,
-      "vagas": 2,
-      "area": 45,
-      "tipo": "Casa (confirmar tipo)",
-      "extras": "Casa com quatro quartos e uma suíte no Jardim Santana para comprar.",
-      "fonte": "QuintoAndar",
-      "url": "https://www.quintoandar.com.br/imovel/895439108/comprar",
-      "link_direto": true,
-      "anuncio_data": null,
-      "imagem": "https://www.quintoandar.com.br/img/800x600/original895439108-988.9171388261625image.jpg",
-      "localizacao": "media",
-      "nota_local": "Bairro residencial; confirme topografia e entorno.",
-      "ids": [
-        "quinto-895439108"
-      ],
-      "outras": [],
-      "primeira_vez": "2026-12-04"
-    },
-    {
       "id": "quinto-894523464",
       "cidade": "São Paulo",
       "bairro": "Jardim Sao Carlos (zona Leste)",
@@ -3657,6 +3632,7 @@
       "localizacao": "media",
       "nota_local": "Bairro residencial; confirme topografia e entorno.",
       "ids": [
+        "quinto-895682920",
         "quinto-895682920"
       ],
       "outras": [],
@@ -3689,33 +3665,6 @@
       "dist_estacao": 6.6,
       "tipo_estacao": "Trem",
       "primeira_vez": "2000-01-01"
-    },
-    {
-      "id": "zl-4539501",
-      "cidade": "São Paulo",
-      "bairro": "Jardim Sapopemba",
-      "preco": 215000,
-      "quartos": 3,
-      "vagas": 2,
-      "area": null,
-      "tipo": "Térrea",
-      "extras": "ZL Imóvel | Casa Térrea, 3 Quartos à Venda, Jardim Sapopemba, São Paulo,  por R$ 215.000,00. Confira! Ótima Oportunidade!",
-      "fonte": "ZL Imóvel",
-      "url": "https://www.zlimovel.com.br/imovel/casa-terrea-venda-210mil-ate-250mil-3quartos-2vagas-jardim-sapopemba-zona-leste-sao-paulo-sp/4539501/",
-      "link_direto": true,
-      "anuncio_data": "2026-12-03",
-      "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/3/Interno/2651/Imovel/4539501/E_1-anuncioimg.jpg",
-      "localizacao": "media",
-      "nota_local": "Bairro residencial; confirme topografia e entorno.",
-      "ids": [
-        "zl-4539501"
-      ],
-      "outras": [],
-      "dist_cofap": 5.2,
-      "estacao": "Fazenda da Juta",
-      "dist_estacao": 0.6,
-      "tipo_estacao": "Trem",
-      "primeira_vez": "2026-12-04"
     },
     {
       "id": "zl-4365900",
@@ -3830,6 +3779,33 @@
       "primeira_vez": "2000-01-01"
     },
     {
+      "id": "zl-4326215",
+      "cidade": "São Paulo",
+      "bairro": "Jardim São Pedro",
+      "preco": 250000,
+      "quartos": 3,
+      "vagas": 2,
+      "area": 100,
+      "tipo": "Térrea",
+      "extras": "ZL Imóvel | Casa Térrea, 3 Quartos à Venda, Jardim São Pedro, São Paulo, 100 m² por R$ 250.000,00. Confira! Ótima Oportunidade!",
+      "fonte": "ZL Imóvel",
+      "url": "https://www.zlimovel.com.br/imovel/casa-terrea-venda-210mil-ate-250mil-3quartos-2vagas-100m2-jardim-sao-pedro-zona-leste-sao-paulo-sp/4326215/",
+      "link_direto": true,
+      "anuncio_data": "2026-01-15",
+      "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/3/Interno/2128/Imovel/4326215/E_20260115134432_69c8af2df3ca4059153a6fbefcf71007.jpg",
+      "localizacao": "media",
+      "nota_local": "Bairro residencial; confirme topografia e entorno.",
+      "ids": [
+        "zl-4326215"
+      ],
+      "outras": [],
+      "dist_cofap": 31.9,
+      "estacao": "Estação de Metrô Capão Redondo",
+      "dist_estacao": 7.0,
+      "tipo_estacao": "Metrô",
+      "primeira_vez": "2026-12-05"
+    },
+    {
       "id": "quinto-895842731",
       "cidade": "São Paulo",
       "bairro": "Jardim Tango",
@@ -3907,27 +3883,27 @@
       "primeira_vez": "2000-01-01"
     },
     {
-      "id": "quinto-894779628",
+      "id": "quinto-894931166",
       "cidade": "São Paulo",
       "bairro": "Jardim Vila Formosa",
       "preco": 360000,
-      "quartos": 4,
-      "vagas": 1,
-      "area": 200,
+      "quartos": 2,
+      "vagas": 5,
+      "area": 165,
       "tipo": "Casa (confirmar tipo)",
-      "extras": "",
+      "extras": "Comprar casa no Jardim Vila Formosa com 2 quartos.",
       "fonte": "QuintoAndar",
-      "url": "https://www.quintoandar.com.br/imovel/894779628/comprar",
+      "url": "https://www.quintoandar.com.br/imovel/894931166/comprar",
       "link_direto": true,
       "anuncio_data": null,
-      "imagem": "https://www.quintoandar.com.br/img/800x600/original894779628-667.4420430880326IMG4902.jpg",
+      "imagem": "https://www.quintoandar.com.br/img/800x600/original894931166-48.0834626218829QuintoAndar2.jpg",
       "localizacao": "media",
       "nota_local": "Bairro residencial; confirme topografia e entorno.",
       "ids": [
-        "quinto-894779628"
+        "quinto-894931166"
       ],
       "outras": [],
-      "primeira_vez": "2026-11-19"
+      "primeira_vez": "2026-12-05"
     },
     {
       "id": "quinto-895678609",
@@ -3947,6 +3923,7 @@
       "localizacao": "media",
       "nota_local": "Bairro residencial; confirme topografia e entorno.",
       "ids": [
+        "quinto-895678609",
         "quinto-895678609"
       ],
       "outras": [],
@@ -3982,6 +3959,33 @@
       "dist_estacao": 1.1,
       "tipo_estacao": "Trem",
       "primeira_vez": "2026-12-02"
+    },
+    {
+      "id": "sp-4551854",
+      "cidade": "São Paulo",
+      "bairro": "Parada Inglesa",
+      "preco": 309900,
+      "quartos": 2,
+      "vagas": null,
+      "area": 44,
+      "tipo": "Térrea",
+      "extras": "SP Imóvel | Casa Térrea, 2 Quartos à Venda, Parada Inglesa, São Paulo, 44 m² por R$ 309.900,00. Confira! Ótima Oportunidade!",
+      "fonte": "SP Imóvel",
+      "url": "https://www.spimovel.com.br/imovel/casa-terrea-venda-300mil-ate-350mil-2quartos-44m2-parada-inglesa-sao-paulo-sp/4551854/",
+      "link_direto": true,
+      "anuncio_data": "2026-12-01",
+      "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/4/Interno/703/Imovel/4551854/E_1-.jpg",
+      "localizacao": "boa",
+      "nota_local": "Bairro consolidado e bem servido.",
+      "ids": [
+        "sp-4551854"
+      ],
+      "outras": [],
+      "dist_cofap": 22.3,
+      "estacao": "Parada Inglesa",
+      "dist_estacao": 0.0,
+      "tipo_estacao": "Metrô",
+      "primeira_vez": "2026-12-05"
     },
     {
       "id": "sp-4571582",
@@ -4180,6 +4184,7 @@
       "localizacao": "media",
       "nota_local": "Bairro residencial; confirme topografia e entorno.",
       "ids": [
+        "quinto-895728563",
         "quinto-895728563"
       ],
       "outras": [],
@@ -4188,6 +4193,33 @@
       "dist_estacao": 5.4,
       "tipo_estacao": "Trem",
       "primeira_vez": "2000-01-01"
+    },
+    {
+      "id": "quinto-895657958",
+      "cidade": "São Paulo",
+      "bairro": "Recanto Verde do Sol",
+      "preco": 320000,
+      "quartos": 4,
+      "vagas": 2,
+      "area": 200,
+      "tipo": "Casa (confirmar tipo)",
+      "extras": "",
+      "fonte": "QuintoAndar",
+      "url": "https://www.quintoandar.com.br/imovel/895657958/comprar",
+      "link_direto": true,
+      "anuncio_data": null,
+      "imagem": "https://www.quintoandar.com.br/img/800x600/original895657958-222.0313291391552543a4c586-4582-4655-aa76-abdb0fe2730a-LEAD3P-6a672c8a-2395-492a-9181-f110835e55ff.jpg",
+      "localizacao": "media",
+      "nota_local": "Bairro residencial; confirme topografia e entorno.",
+      "ids": [
+        "quinto-895657958"
+      ],
+      "outras": [],
+      "dist_cofap": 8.7,
+      "estacao": "Jardim Colonial",
+      "dist_estacao": 5.4,
+      "tipo_estacao": "Trem",
+      "primeira_vez": "2026-12-05"
     },
     {
       "id": "quinto-894823429",
@@ -4243,33 +4275,6 @@
       "dist_estacao": 0.3,
       "tipo_estacao": "Trem",
       "primeira_vez": "2026-11-29"
-    },
-    {
-      "id": "quinto-895633612",
-      "cidade": "São Paulo",
-      "bairro": "São Lucas",
-      "preco": 355000,
-      "quartos": 2,
-      "vagas": 1,
-      "area": 72,
-      "tipo": "Casa (confirmar tipo)",
-      "extras": "",
-      "fonte": "QuintoAndar",
-      "url": "https://www.quintoandar.com.br/imovel/895633612/comprar",
-      "link_direto": true,
-      "anuncio_data": null,
-      "imagem": "https://www.quintoandar.com.br/img/800x600/original895633612-914.774400942628596796cd8-a52f-4e15-8876-a2e2465bb942-LEAD3P-92328aef-3915-4b81-91d3-afb17a13ef07.jpeg",
-      "localizacao": "media",
-      "nota_local": "Bairro residencial; confirme topografia e entorno.",
-      "ids": [
-        "quinto-895633612"
-      ],
-      "outras": [],
-      "dist_cofap": 9.2,
-      "estacao": "São Lucas",
-      "dist_estacao": 0.0,
-      "tipo_estacao": "Trem",
-      "primeira_vez": "2026-12-04"
     },
     {
       "id": "quinto-895712788",
@@ -4461,29 +4466,6 @@
       "primeira_vez": "2000-01-01"
     },
     {
-      "id": "quinto-894609606",
-      "cidade": "São Paulo",
-      "bairro": "Vila Iguaçu",
-      "preco": 340000,
-      "quartos": 8,
-      "vagas": 2,
-      "area": 120,
-      "tipo": "Casa (confirmar tipo)",
-      "extras": "Comprar casa com 8 quartos e varanda.",
-      "fonte": "QuintoAndar",
-      "url": "https://www.quintoandar.com.br/imovel/894609606/comprar",
-      "link_direto": true,
-      "anuncio_data": null,
-      "imagem": "https://www.quintoandar.com.br/img/800x600/original894609606-246.83218999914624IMG9332.jpg",
-      "localizacao": "media",
-      "nota_local": "Bairro residencial; confirme topografia e entorno.",
-      "ids": [
-        "quinto-894609606"
-      ],
-      "outras": [],
-      "primeira_vez": "2026-12-04"
-    },
-    {
       "id": "quinto-895314461",
       "cidade": "São Paulo",
       "bairro": "Vila Jacuí",
@@ -4619,33 +4601,6 @@
       "dist_estacao": 1.5,
       "tipo_estacao": "Trem",
       "primeira_vez": "2000-01-01"
-    },
-    {
-      "id": "quinto-895548151",
-      "cidade": "São Paulo",
-      "bairro": "Vila Mendes",
-      "preco": 280000,
-      "quartos": 7,
-      "vagas": 2,
-      "area": 300,
-      "tipo": "Casa (confirmar tipo)",
-      "extras": "",
-      "fonte": "QuintoAndar",
-      "url": "https://www.quintoandar.com.br/imovel/895548151/comprar",
-      "link_direto": true,
-      "anuncio_data": null,
-      "imagem": "https://www.quintoandar.com.br/img/800x600/original895548151-366.04175369947734292b600d-111c-4b73-86cf-4fe18623090b-LEAD3P-4dc9e097-a362-4693-a29f-d4d7aae579f3.jpg",
-      "localizacao": "media",
-      "nota_local": "Bairro residencial; confirme topografia e entorno.",
-      "ids": [
-        "quinto-895548151"
-      ],
-      "outras": [],
-      "dist_cofap": 17.3,
-      "estacao": "Bresser-Mooca",
-      "dist_estacao": 0.5,
-      "tipo_estacao": "Metrô",
-      "primeira_vez": "2026-12-04"
     },
     {
       "id": "quinto-895493376",
