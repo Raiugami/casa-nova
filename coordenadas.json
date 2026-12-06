@@ -1332,5 +1332,14 @@
 "Jardim Canada|Mauá": [
 -23.67037,
 -46.42101
-]
+],
+"Jardim Nova Canaa|São Bernardo do Campo": [
+-23.7743,
+-46.61482
+],
+"Jardim Belem|São Paulo": false,
+"Jardim Gonzaga|São Paulo": false,
+"Parque Cisper|São Paulo": false,
+"Vila Nova Teresa|São Paulo": false,
+"Vila Robertina|São Paulo": false
 }
