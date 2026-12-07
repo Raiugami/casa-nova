@@ -1341,5 +1341,10 @@
 "Jardim Gonzaga|São Paulo": false,
 "Parque Cisper|São Paulo": false,
 "Vila Nova Teresa|São Paulo": false,
-"Vila Robertina|São Paulo": false
+"Vila Robertina|São Paulo": false,
+"São Mateus|São Paulo": [
+-23.5983,
+-46.4817
+],
+"Vila Paiva|São Paulo": false
 }
