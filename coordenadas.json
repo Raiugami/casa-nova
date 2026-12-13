@@ -1364,5 +1364,27 @@
 -23.61123,
 -46.46402
 ],
-"Jardim Belém|São Paulo": false
+"Jardim Belém|São Paulo": false,
+"Cohab Teotonio Vilela|São Paulo": false,
+"Jardim Adutora|São Paulo": [
+-23.61952,
+-46.50746
+],
+"Jardim Japão|São Paulo": [
+-23.50218,
+-46.58089
+],
+"Santo Amaro|São Paulo": [
+-23.64247,
+-46.69989
+],
+"Vila Ivg|São Paulo": [
+-23.60444,
+-46.53273
+],
+"Vila Marieta (ZL)|São Paulo": [
+-23.51639,
+-46.52316
+],
+"Vila Santa Clara|São Paulo": false
 }
