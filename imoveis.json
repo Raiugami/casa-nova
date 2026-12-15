@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-14",
+  "atualizado_em": "2026-12-15",
   "fontes_consultadas": [
     "QuintoAndar",
     "SP Imóvel",
@@ -54,7 +54,6 @@
       "localizacao": "media",
       "nota_local": "Bairro residencial; confirme topografia e entorno.",
       "ids": [
-        "quinto-895629831",
         "quinto-895629831",
         "quinto-895629831",
         "quinto-895629831"
@@ -136,7 +135,7 @@
       "fonte": "SP Imóvel",
       "url": "https://www.spimovel.com.br/imovel/casa-terrea-venda-300mil-ate-350mil-2quartos-3vagas-117m2-jardim-itapark-velho-maua-sao-paulo-sp/4276280/",
       "link_direto": true,
-      "anuncio_data": "2026-12-13",
+      "anuncio_data": "2026-12-14",
       "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/1/Interno/3495/Imovel/4276280/E_1-338eb57dc3a28e07eee2a8cf90c907f4.jpg",
       "localizacao": "atencao",
       "nota_local": "Região periférica ou com ruas em morro.",
@@ -543,6 +542,33 @@
       "primeira_vez": "2026-12-13"
     },
     {
+      "id": "sp-3770267",
+      "cidade": "Santo André",
+      "bairro": "Jardim Cristiane",
+      "preco": 360000,
+      "quartos": 2,
+      "vagas": 2,
+      "area": 102,
+      "tipo": "Térrea",
+      "extras": "SP Imóvel | Casa Térrea, 2 Quartos à Venda, Jardim Cristiane, Santo André, 102 m² por R$ 360.000,00. Confira! Ótima Oportunidade!",
+      "fonte": "SP Imóvel",
+      "url": "https://www.spimovel.com.br/imovel/casa-terrea-venda-350mil-ate-400mil-2quartos-2vagas-102m2-jardim-cristiane-santo-andre-sao-paulo-sp/3770267/",
+      "link_direto": true,
+      "anuncio_data": "2026-12-14",
+      "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/1/Interno/5597/Imovel/3770267/E_1-FAOdl0NXnrRgGfIJV7dVorEZUXkD4enz.jpg",
+      "localizacao": "atencao",
+      "nota_local": "Região periférica ou com ruas em morro.",
+      "ids": [
+        "sp-3770267"
+      ],
+      "outras": [],
+      "dist_cofap": 5.1,
+      "estacao": "Estação Santo André-Prefeito Celso Daniel",
+      "dist_estacao": 3.8,
+      "tipo_estacao": "Trem",
+      "primeira_vez": "2026-12-15"
+    },
+    {
       "id": "sp-4339274",
       "cidade": "Santo André",
       "bairro": "Jardim Irene",
@@ -562,7 +588,8 @@
       "ids": [
         "sp-4339274",
         "sp-4342915",
-        "sp-4343067"
+        "sp-4343067",
+        "sp-4343244"
       ],
       "outras": [
         {
@@ -572,6 +599,10 @@
         {
           "fonte": "SP Imóvel",
           "url": "https://www.spimovel.com.br/imovel/casa-terrea-venda-300mil-ate-350mil-2quartos-1vaga-135m2-jardim-irene-santo-andre-sao-paulo-sp/4343067/"
+        },
+        {
+          "fonte": "SP Imóvel",
+          "url": "https://www.spimovel.com.br/imovel/casa-terrea-venda-300mil-ate-350mil-2quartos-1vaga-135m2-jardim-irene-santo-andre-sao-paulo-sp/4343244/"
         }
       ],
       "dist_cofap": 5.9,
@@ -584,7 +615,7 @@
       "id": "quinto-895387314",
       "cidade": "Santo André",
       "bairro": "Jardim Irene",
-      "preco": 330000,
+      "preco": 315000,
       "quartos": 2,
       "vagas": 1,
       "area": 150,
@@ -653,6 +684,7 @@
       "nota_local": "Bairro consolidado e bem servido.",
       "ids": [
         "quinto-895710564",
+        "quinto-895710564",
         "quinto-895710564"
       ],
       "outras": [],
@@ -680,6 +712,7 @@
       "localizacao": "media",
       "nota_local": "Bairro residencial; confirme topografia e entorno.",
       "ids": [
+        "quinto-894728185",
         "quinto-894728185"
       ],
       "outras": [],
@@ -771,6 +804,33 @@
       "dist_estacao": 3.3,
       "tipo_estacao": "Trem",
       "primeira_vez": "2000-01-01"
+    },
+    {
+      "id": "quinto-895655957",
+      "cidade": "Santo André",
+      "bairro": "Parque Erasmo Assunção",
+      "preco": 270000,
+      "quartos": 3,
+      "vagas": 1,
+      "area": 36,
+      "tipo": "Casa (confirmar tipo)",
+      "extras": "",
+      "fonte": "QuintoAndar",
+      "url": "https://www.quintoandar.com.br/imovel/895655957/comprar",
+      "link_direto": true,
+      "anuncio_data": null,
+      "imagem": "https://www.quintoandar.com.br/img/800x600/original895655957-889.299830427042884b93dd2-1eb8-4fe2-a7b8-95e84d9104c1-LEAD3P-b83e6d70-887b-4e59-aed7-2d02be20997e.jpeg",
+      "localizacao": "media",
+      "nota_local": "Bairro residencial; confirme topografia e entorno.",
+      "ids": [
+        "quinto-895655957"
+      ],
+      "outras": [],
+      "dist_cofap": 1.8,
+      "estacao": "Prefeito Celso Daniel - Santo André",
+      "dist_estacao": 2.9,
+      "tipo_estacao": "Trem",
+      "primeira_vez": "2026-12-15"
     },
     {
       "id": "quinto-895351300",
@@ -983,7 +1043,6 @@
       "ids": [
         "quinto-895773572",
         "quinto-895773572",
-        "quinto-895773572",
         "quinto-895773572"
       ],
       "outras": [],
@@ -1134,6 +1193,33 @@
       "primeira_vez": "2000-01-01"
     },
     {
+      "id": "quinto-894754677",
+      "cidade": "Santo André",
+      "bairro": "Utinga",
+      "preco": 344999,
+      "quartos": 3,
+      "vagas": 1,
+      "area": 95,
+      "tipo": "Casa (confirmar tipo)",
+      "extras": "Casa em Utinga com 3 quartos e quintal, ideal para comprar e ter animais.",
+      "fonte": "QuintoAndar",
+      "url": "https://www.quintoandar.com.br/imovel/894754677/comprar",
+      "link_direto": true,
+      "anuncio_data": null,
+      "imagem": "https://www.quintoandar.com.br/img/800x600/original894754677-219.31800206578222IMG4254.jpeg",
+      "localizacao": "boa",
+      "nota_local": "Bairro consolidado e bem servido.",
+      "ids": [
+        "quinto-894754677"
+      ],
+      "outras": [],
+      "dist_cofap": 6.3,
+      "estacao": "Utinga",
+      "dist_estacao": 0.0,
+      "tipo_estacao": "Trem",
+      "primeira_vez": "2026-12-15"
+    },
+    {
       "id": "quinto-894966375",
       "cidade": "Santo André",
       "bairro": "Vila Alto de Santo Andre",
@@ -1206,6 +1292,7 @@
       "localizacao": "boa",
       "nota_local": "Bairro consolidado e bem servido.",
       "ids": [
+        "quinto-895499467",
         "quinto-895499467"
       ],
       "outras": [],
@@ -1273,6 +1360,36 @@
       "dist_estacao": 3.8,
       "tipo_estacao": "Trem",
       "primeira_vez": "2000-01-01"
+    },
+    {
+      "id": "quinto-895156608",
+      "cidade": "Santo André",
+      "bairro": "Vila Homero Thon",
+      "preco": 350000,
+      "quartos": 2,
+      "vagas": 4,
+      "area": 180,
+      "tipo": "Casa (confirmar tipo)",
+      "extras": "Casa à venda na Vila Homero Thon com 2 quartos.",
+      "fonte": "QuintoAndar",
+      "url": "https://www.quintoandar.com.br/imovel/895156608/comprar",
+      "link_direto": true,
+      "anuncio_data": null,
+      "imagem": "https://www.quintoandar.com.br/img/800x600/original895156608-606.5152730056889IMG8426.jpeg",
+      "localizacao": "media",
+      "nota_local": "Bairro residencial; confirme topografia e entorno.",
+      "ids": [
+        "quinto-895156608",
+        "quinto-895156608",
+        "quinto-895156608",
+        "quinto-895156608"
+      ],
+      "outras": [],
+      "dist_cofap": 1.6,
+      "estacao": "Estação Santo André-Prefeito Celso Daniel",
+      "dist_estacao": 3.0,
+      "tipo_estacao": "Trem",
+      "primeira_vez": "2026-12-15"
     },
     {
       "id": "quinto-895528449",
@@ -1414,6 +1531,7 @@
         "quinto-895570529",
         "quinto-895570529",
         "quinto-895570529",
+        "quinto-895570529",
         "quinto-895570529"
       ],
       "outras": [],
@@ -1422,64 +1540,6 @@
       "dist_estacao": 2.7,
       "tipo_estacao": "Trem",
       "primeira_vez": "2000-01-01"
-    },
-    {
-      "id": "sp-4348711",
-      "cidade": "Santo André",
-      "bairro": "Vila Palmares",
-      "preco": 300000,
-      "quartos": 2,
-      "vagas": 1,
-      "area": 106,
-      "tipo": "Térrea",
-      "extras": "SP Imóvel | Casa Térrea, 2 Quartos à Venda, Vila Palmares, Santo André, 106 m² por R$ 300.000,00. Confira! Ótima Oportunidade!",
-      "fonte": "SP Imóvel",
-      "url": "https://www.spimovel.com.br/imovel/casa-terrea-venda-250mil-ate-300mil-2quartos-1vaga-106m2-vila-palmares-santo-andre-sao-paulo-sp/4348711/",
-      "link_direto": true,
-      "anuncio_data": "2026-07-15",
-      "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/1/Interno/4371/Imovel/4348711/E_1-.jpg",
-      "localizacao": "boa",
-      "nota_local": "Bairro consolidado e bem servido.",
-      "ids": [
-        "sp-4348711"
-      ],
-      "outras": [],
-      "dist_cofap": 7.0,
-      "estacao": "Prefeito Saladino",
-      "dist_estacao": 2.7,
-      "tipo_estacao": "Trem",
-      "primeira_vez": "2026-12-13"
-    },
-    {
-      "id": "quinto-895795013",
-      "cidade": "Santo André",
-      "bairro": "Vila Príncipe de Gales",
-      "preco": 310500,
-      "quartos": 2,
-      "vagas": 1,
-      "area": 47,
-      "tipo": "Casa (confirmar tipo)",
-      "extras": "",
-      "fonte": "QuintoAndar",
-      "url": "https://www.quintoandar.com.br/imovel/895795013/comprar",
-      "link_direto": true,
-      "anuncio_data": null,
-      "imagem": "https://www.quintoandar.com.br/img/800x600/original895795013-174.07721851395698a78b7890-5513-4ff1-a951-6d06df10c238-LEAD3P-f5f96c5c-f4e1-4bc6-90eb-8249e5a73ada.jpeg",
-      "localizacao": "media",
-      "nota_local": "Bairro residencial; confirme topografia e entorno.",
-      "ids": [
-        "quinto-895795013",
-        "quinto-895795013",
-        "quinto-895795013",
-        "quinto-895795013",
-        "quinto-895795013"
-      ],
-      "outras": [],
-      "dist_cofap": 6.1,
-      "estacao": "Estação Santo André-Prefeito Celso Daniel",
-      "dist_estacao": 2.6,
-      "tipo_estacao": "Trem",
-      "primeira_vez": "2026-11-19"
     },
     {
       "id": "sp-4588687",
@@ -1582,7 +1642,6 @@
       "localizacao": "atencao",
       "nota_local": "Região periférica ou com ruas em morro.",
       "ids": [
-        "quinto-895589322",
         "quinto-895589322",
         "quinto-895589322",
         "quinto-895589322"
@@ -1714,6 +1773,33 @@
       "dist_estacao": 5.1,
       "tipo_estacao": "Trem",
       "primeira_vez": "2000-01-01"
+    },
+    {
+      "id": "sp-4590225",
+      "cidade": "Santo André",
+      "bairro": "Vila São João",
+      "preco": 338000,
+      "quartos": 3,
+      "vagas": 2,
+      "area": 100,
+      "tipo": "Térrea",
+      "extras": "SP Imóvel | Casa Térrea, 3 Quartos à Venda, Vila São João, Santo André, 100 m² por R$ 338.000,00. Confira! Ótima Oportunidade!",
+      "fonte": "SP Imóvel",
+      "url": "https://www.spimovel.com.br/imovel/casa-terrea-venda-300mil-ate-350mil-3quartos-2vagas-100m2-vila-sao-joao-santo-andre-sao-paulo-sp/4590225/",
+      "link_direto": true,
+      "anuncio_data": "2026-12-14",
+      "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/1/Interno/10611/Imovel/4590225/E_20261214181234_14094910-12ea-4dda-adf4-ffa0b6a5ed72.jpg",
+      "localizacao": "media",
+      "nota_local": "Bairro residencial; confirme topografia e entorno.",
+      "ids": [
+        "sp-4590225"
+      ],
+      "outras": [],
+      "dist_cofap": 6.4,
+      "estacao": "Estação Santo André-Prefeito Celso Daniel",
+      "dist_estacao": 3.6,
+      "tipo_estacao": "Trem",
+      "primeira_vez": "2026-12-15"
     },
     {
       "id": "quinto-895405337",
@@ -2243,6 +2329,29 @@
       "primeira_vez": "2026-11-04"
     },
     {
+      "id": "quinto-895407525",
+      "cidade": "São Bernardo do Campo",
+      "bairro": "Jardim Cipreste",
+      "preco": 335500,
+      "quartos": 2,
+      "vagas": 1,
+      "area": 89,
+      "tipo": "Casa (confirmar tipo)",
+      "extras": "Comprar casa com 2 quartos.",
+      "fonte": "QuintoAndar",
+      "url": "https://www.quintoandar.com.br/imovel/895407525/comprar",
+      "link_direto": true,
+      "anuncio_data": null,
+      "imagem": "https://www.quintoandar.com.br/img/800x600/original895407525-219.8739119316071REN3726.jpg",
+      "localizacao": "media",
+      "nota_local": "Bairro residencial; confirme topografia e entorno.",
+      "ids": [
+        "quinto-895407525"
+      ],
+      "outras": [],
+      "primeira_vez": "2026-12-15"
+    },
+    {
       "id": "quinto-895670303",
       "cidade": "São Bernardo do Campo",
       "bairro": "Jardim Ipe",
@@ -2273,7 +2382,7 @@
       "id": "quinto-895387315",
       "cidade": "São Bernardo do Campo",
       "bairro": "Jardim Irene",
-      "preco": 330000,
+      "preco": 315000,
       "quartos": 2,
       "vagas": 2,
       "area": 150,
@@ -2335,7 +2444,6 @@
       "nota_local": "Bairro residencial; confirme topografia e entorno.",
       "ids": [
         "quinto-895878172",
-        "quinto-895878172",
         "quinto-895878172"
       ],
       "outras": [],
@@ -2359,7 +2467,6 @@
       "localizacao": "media",
       "nota_local": "Bairro residencial; confirme topografia e entorno.",
       "ids": [
-        "quinto-895896993",
         "quinto-895896993"
       ],
       "outras": [],
@@ -2835,7 +2942,6 @@
       "ids": [
         "quinto-895919951",
         "quinto-895919951",
-        "quinto-895919951",
         "quinto-895919951"
       ],
       "outras": [],
@@ -2844,33 +2950,6 @@
       "dist_estacao": 9.0,
       "tipo_estacao": "Trem",
       "primeira_vez": "2026-12-10"
-    },
-    {
-      "id": "zl-4588629",
-      "cidade": "São Paulo",
-      "bairro": "Aricanduva",
-      "preco": 60000,
-      "quartos": 3,
-      "vagas": 2,
-      "area": 71,
-      "tipo": "Térrea",
-      "extras": "ZL Imóvel | Casa Térrea, 3 Quartos à Venda, Aricanduva, São Paulo, 71 m² por R$ 60.000,00. Confira! Ótima Oportunidade!",
-      "fonte": "ZL Imóvel",
-      "url": "https://www.zlimovel.com.br/imovel/casa-terrea-venda-rs60000-3quartos-2vagas-71m2-aricanduva-zona-leste-sao-paulo-sp/4588629/",
-      "link_direto": true,
-      "anuncio_data": "2026-12-11",
-      "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/3/Interno/10608/Imovel/4588629/E_20261211134729_2cd0d90a-6f2d-4571-8609-10d9fc8af417.jpg",
-      "localizacao": "media",
-      "nota_local": "Bairro residencial; confirme topografia e entorno.",
-      "ids": [
-        "zl-4588629"
-      ],
-      "outras": [],
-      "dist_cofap": 8.9,
-      "estacao": "Vila União",
-      "dist_estacao": 2.8,
-      "tipo_estacao": "Trem",
-      "primeira_vez": "2026-12-12"
     },
     {
       "id": "zl-4589055",
@@ -3156,8 +3235,8 @@
       "fonte": "SP Imóvel",
       "url": "https://www.spimovel.com.br/imovel/casa-terrea-venda-210mil-ate-250mil-2quartos-2vagas-60m2-cidade-tiradentes-sao-paulo-sp/4559715/",
       "link_direto": true,
-      "anuncio_data": "2026-12-13",
-      "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/3/Interno/8871/Imovel/4559715/E_20261106220257_whatsapp-image-2026-11-06-at-18.58.26-3.jpg",
+      "anuncio_data": "2026-12-14",
+      "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/3/Interno/8871/Imovel/4559715/E_20261106220516_whatsapp-image-2026-11-06-at-18.58.26-3.jpg",
       "localizacao": "atencao",
       "nota_local": "Região periférica ou com ruas em morro.",
       "ids": [
@@ -3210,8 +3289,8 @@
       "fonte": "SP Imóvel",
       "url": "https://www.spimovel.com.br/imovel/casa-terrea-venda-250mil-ate-300mil-2quartos-2vagas-125m2-cidade-tiradentes-sao-paulo-sp/4503050/",
       "link_direto": true,
-      "anuncio_data": "2026-12-13",
-      "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/3/Interno/8871/Imovel/4503050/E_20260818163220_whatsapp-image-2026-08-18-at-13.09.59.jpg",
+      "anuncio_data": "2026-12-14",
+      "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/3/Interno/8871/Imovel/4503050/E_20260818163222_whatsapp-image-2026-08-18-at-13.09.59-1.jpg",
       "localizacao": "atencao",
       "nota_local": "Região periférica ou com ruas em morro.",
       "ids": [
@@ -3334,33 +3413,6 @@
       "primeira_vez": "2000-01-01"
     },
     {
-      "id": "sp-4372447",
-      "cidade": "São Paulo",
-      "bairro": "Furnas",
-      "preco": 280000,
-      "quartos": 2,
-      "vagas": 2,
-      "area": 80,
-      "tipo": "Térrea",
-      "extras": "SP Imóvel | Casa Térrea, 2 Quartos à Venda, Furnas, São Paulo, 80 m² por R$ 280.000,00. Confira! Ótima Oportunidade!",
-      "fonte": "SP Imóvel",
-      "url": "https://www.spimovel.com.br/imovel/casa-terrea-venda-250mil-ate-300mil-2quartos-2vagas-80m2-furnas-sao-paulo-sp/4372447/",
-      "link_direto": true,
-      "anuncio_data": "2026-12-13",
-      "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/4/Interno/58/Imovel/4372447/E_1-19233_i9Ki3Z_1923369a7287149630.jpg",
-      "localizacao": "media",
-      "nota_local": "Bairro residencial; confirme topografia e entorno.",
-      "ids": [
-        "sp-4372447"
-      ],
-      "outras": [],
-      "dist_cofap": 25.9,
-      "estacao": "Tucuruvi",
-      "dist_estacao": 4.2,
-      "tipo_estacao": "Metrô",
-      "primeira_vez": "2026-12-13"
-    },
-    {
       "id": "sp-4504016",
       "cidade": "São Paulo",
       "bairro": "Guaianases",
@@ -3386,33 +3438,6 @@
       "dist_estacao": 1.4,
       "tipo_estacao": "Trem",
       "primeira_vez": "2026-11-29"
-    },
-    {
-      "id": "sp-4487204",
-      "cidade": "São Paulo",
-      "bairro": "Guaianases",
-      "preco": 299000,
-      "quartos": 3,
-      "vagas": 1,
-      "area": 90,
-      "tipo": "Térrea",
-      "extras": "SP Imóvel | Casa Térrea, 3 Quartos à Venda, Guaianases, São Paulo, 90 m² por R$ 299.000,00. Confira! Ótima Oportunidade!",
-      "fonte": "SP Imóvel",
-      "url": "https://www.spimovel.com.br/imovel/casa-terrea-venda-250mil-ate-300mil-3quartos-1vaga-90m2-guaianases-sao-paulo-sp/4487204/",
-      "link_direto": true,
-      "anuncio_data": "2026-12-13",
-      "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/3/Interno/10494/Imovel/4487204/E_1-2a8af07ded5db1d0dd05862811626a1e.jpg",
-      "localizacao": "atencao",
-      "nota_local": "Região periférica ou com ruas em morro.",
-      "ids": [
-        "sp-4487204"
-      ],
-      "outras": [],
-      "dist_cofap": 14.4,
-      "estacao": "Guaianases",
-      "dist_estacao": 1.4,
-      "tipo_estacao": "Trem",
-      "primeira_vez": "2026-12-14"
     },
     {
       "id": "quinto-893272996",
@@ -3772,7 +3797,6 @@
       "localizacao": "media",
       "nota_local": "Bairro residencial; confirme topografia e entorno.",
       "ids": [
-        "quinto-892956084",
         "quinto-892956084"
       ],
       "outras": [],
@@ -3930,31 +3954,31 @@
       "primeira_vez": "2000-01-01"
     },
     {
-      "id": "zl-4587193",
+      "id": "quinto-895931759",
       "cidade": "São Paulo",
-      "bairro": "Jardim Santa Terezinha",
-      "preco": 270000,
-      "quartos": 5,
-      "vagas": 1,
-      "area": 150,
-      "tipo": "Térrea",
-      "extras": "ZL Imóvel | Casa Térrea, 5 Quartos à Venda, Jardim Santa Terezinha, São Paulo, 150 m² por R$ 270.000,00. Confira! Ótima Oportunidade!",
-      "fonte": "ZL Imóvel",
-      "url": "https://www.zlimovel.com.br/imovel/casa-terrea-venda-250mil-ate-300mil-5quartos-1vaga-150m2-jardim-santa-terezinha-zona-leste-sao-paulo-sp/4587193/",
+      "bairro": "Jardim Sao Carlos (zona Leste)",
+      "preco": 225000,
+      "quartos": 6,
+      "vagas": 2,
+      "area": 80,
+      "tipo": "Casa (confirmar tipo)",
+      "extras": "Casa à venda no Jardim Sao Carlos, zona Leste, com seis quartos.",
+      "fonte": "QuintoAndar",
+      "url": "https://www.quintoandar.com.br/imovel/895931759/comprar",
       "link_direto": true,
-      "anuncio_data": "2026-12-13",
-      "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/3/Interno/2035/Imovel/4587193/E_1-f4499ac336e497bb32d0cd83.jpg",
+      "anuncio_data": null,
+      "imagem": "https://www.quintoandar.com.br/img/800x600/original895931759-104.359963078635261000423001.jpg",
       "localizacao": "media",
       "nota_local": "Bairro residencial; confirme topografia e entorno.",
       "ids": [
-        "zl-4587193"
+        "quinto-895931759"
       ],
       "outras": [],
-      "dist_cofap": 30.2,
+      "dist_cofap": 23.3,
       "estacao": "Varginha",
-      "dist_estacao": 9.3,
+      "dist_estacao": 3.2,
       "tipo_estacao": "Trem",
-      "primeira_vez": "2026-12-14"
+      "primeira_vez": "2026-12-15"
     },
     {
       "id": "quinto-894523464",
@@ -4034,33 +4058,6 @@
       "dist_estacao": 6.6,
       "tipo_estacao": "Trem",
       "primeira_vez": "2000-01-01"
-    },
-    {
-      "id": "sp-4539501",
-      "cidade": "São Paulo",
-      "bairro": "Jardim Sapopemba",
-      "preco": 215000,
-      "quartos": 3,
-      "vagas": 2,
-      "area": null,
-      "tipo": "Térrea",
-      "extras": "SP Imóvel | Casa Térrea, 3 Quartos à Venda, Jardim Sapopemba, São Paulo,  por R$ 215.000,00. Confira! Ótima Oportunidade!",
-      "fonte": "SP Imóvel",
-      "url": "https://www.spimovel.com.br/imovel/casa-terrea-venda-210mil-ate-250mil-3quartos-2vagas-jardim-sapopemba-sao-paulo-sp/4539501/",
-      "link_direto": true,
-      "anuncio_data": "2026-12-12",
-      "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/3/Interno/2651/Imovel/4539501/E_1-anuncioimg.jpg",
-      "localizacao": "media",
-      "nota_local": "Bairro residencial; confirme topografia e entorno.",
-      "ids": [
-        "sp-4539501"
-      ],
-      "outras": [],
-      "dist_cofap": 5.2,
-      "estacao": "Fazenda da Juta",
-      "dist_estacao": 0.6,
-      "tipo_estacao": "Trem",
-      "primeira_vez": "2026-12-13"
     },
     {
       "id": "quinto-895803505",
@@ -4174,7 +4171,7 @@
       "id": "quinto-895329616",
       "cidade": "São Paulo",
       "bairro": "Jardim Três Marias",
-      "preco": 340000,
+      "preco": 325000,
       "quartos": 2,
       "vagas": 1,
       "area": 125,
@@ -4198,6 +4195,33 @@
       "primeira_vez": "2026-12-14"
     },
     {
+      "id": "quinto-895679937",
+      "cidade": "São Paulo",
+      "bairro": "Jardim Vera Cruz(zona Leste)",
+      "preco": 250000,
+      "quartos": 3,
+      "vagas": 1,
+      "area": 121,
+      "tipo": "Casa (confirmar tipo)",
+      "extras": "Casa à venda com 3 quartos e quintal.",
+      "fonte": "QuintoAndar",
+      "url": "https://www.quintoandar.com.br/imovel/895679937/comprar",
+      "link_direto": true,
+      "anuncio_data": null,
+      "imagem": "https://www.quintoandar.com.br/img/800x600/original895679937-106.7123162169817320260825134804.jpg",
+      "localizacao": "media",
+      "nota_local": "Bairro residencial; confirme topografia e entorno.",
+      "ids": [
+        "quinto-895679937"
+      ],
+      "outras": [],
+      "dist_cofap": 30.5,
+      "estacao": "Mendes - Vila Natal",
+      "dist_estacao": 7.3,
+      "tipo_estacao": "Trem",
+      "primeira_vez": "2026-12-15"
+    },
+    {
       "id": "quinto-894931166",
       "cidade": "São Paulo",
       "bairro": "Jardim Vila Formosa",
@@ -4215,6 +4239,7 @@
       "localizacao": "media",
       "nota_local": "Bairro residencial; confirme topografia e entorno.",
       "ids": [
+        "quinto-894931166",
         "quinto-894931166"
       ],
       "outras": [],
@@ -4249,33 +4274,6 @@
       "primeira_vez": "2026-12-02"
     },
     {
-      "id": "sp-4575438",
-      "cidade": "São Paulo",
-      "bairro": "Parada Inglesa",
-      "preco": 290000,
-      "quartos": 2,
-      "vagas": null,
-      "area": 28,
-      "tipo": "Térrea",
-      "extras": "SP Imóvel | Casa Térrea, 2 Quartos à Venda, Parada Inglesa, São Paulo, 28 m² por R$ 290.000,00. Confira! Ótima Oportunidade!",
-      "fonte": "SP Imóvel",
-      "url": "https://www.spimovel.com.br/imovel/casa-terrea-venda-250mil-ate-300mil-2quartos-28m2-parada-inglesa-sao-paulo-sp/4575438/",
-      "link_direto": true,
-      "anuncio_data": "2026-12-09",
-      "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/4/Interno/10599/Imovel/4575438/E_1-Area-de-Servico.jpg",
-      "localizacao": "boa",
-      "nota_local": "Bairro consolidado e bem servido.",
-      "ids": [
-        "sp-4575438"
-      ],
-      "outras": [],
-      "dist_cofap": 22.3,
-      "estacao": "Parada Inglesa",
-      "dist_estacao": 0.0,
-      "tipo_estacao": "Metrô",
-      "primeira_vez": "2026-12-10"
-    },
-    {
       "id": "sp-4581147",
       "cidade": "São Paulo",
       "bairro": "Parada Inglesa",
@@ -4307,114 +4305,6 @@
       "dist_estacao": 0.0,
       "tipo_estacao": "Metrô",
       "primeira_vez": "2026-12-07"
-    },
-    {
-      "id": "sp-4551374",
-      "cidade": "São Paulo",
-      "bairro": "Parada Inglesa",
-      "preco": 299000,
-      "quartos": 2,
-      "vagas": null,
-      "area": 40,
-      "tipo": "Térrea",
-      "extras": "SP Imóvel | Casa Térrea, 2 Quartos à Venda, Parada Inglesa, São Paulo, 40 m² por R$ 299.000,00. Confira! Ótima Oportunidade!",
-      "fonte": "SP Imóvel",
-      "url": "https://www.spimovel.com.br/imovel/casa-terrea-venda-250mil-ate-300mil-2quartos-40m2-parada-inglesa-sao-paulo-sp/4551374/",
-      "link_direto": true,
-      "anuncio_data": "2026-12-08",
-      "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/4/Interno/703/Imovel/4551374/E_1-.jpg",
-      "localizacao": "boa",
-      "nota_local": "Bairro consolidado e bem servido.",
-      "ids": [
-        "sp-4551374",
-        "sp-4551375",
-        "sp-4551855"
-      ],
-      "outras": [
-        {
-          "fonte": "SP Imóvel",
-          "url": "https://www.spimovel.com.br/imovel/casa-terrea-venda-250mil-ate-300mil-2quartos-40m2-parada-inglesa-sao-paulo-sp/4551375/"
-        },
-        {
-          "fonte": "SP Imóvel",
-          "url": "https://www.spimovel.com.br/imovel/casa-terrea-venda-250mil-ate-300mil-2quartos-40m2-parada-inglesa-sao-paulo-sp/4551855/"
-        }
-      ],
-      "dist_cofap": 22.3,
-      "estacao": "Parada Inglesa",
-      "dist_estacao": 0.0,
-      "tipo_estacao": "Metrô",
-      "primeira_vez": "2026-12-13"
-    },
-    {
-      "id": "sp-4551376",
-      "cidade": "São Paulo",
-      "bairro": "Parada Inglesa",
-      "preco": 309900,
-      "quartos": 2,
-      "vagas": null,
-      "area": 44,
-      "tipo": "Térrea",
-      "extras": "SP Imóvel | Casa Térrea, 2 Quartos à Venda, Parada Inglesa, São Paulo, 44 m² por R$ 309.900,00. Confira! Ótima Oportunidade!",
-      "fonte": "SP Imóvel",
-      "url": "https://www.spimovel.com.br/imovel/casa-terrea-venda-300mil-ate-350mil-2quartos-44m2-parada-inglesa-sao-paulo-sp/4551376/",
-      "link_direto": true,
-      "anuncio_data": "2026-12-08",
-      "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/4/Interno/703/Imovel/4551376/E_1-.jpg",
-      "localizacao": "boa",
-      "nota_local": "Bairro consolidado e bem servido.",
-      "ids": [
-        "sp-4551376",
-        "sp-4551854",
-        "sp-4551857",
-        "sp-4551858"
-      ],
-      "outras": [
-        {
-          "fonte": "SP Imóvel",
-          "url": "https://www.spimovel.com.br/imovel/casa-terrea-venda-300mil-ate-350mil-2quartos-44m2-parada-inglesa-sao-paulo-sp/4551854/"
-        },
-        {
-          "fonte": "SP Imóvel",
-          "url": "https://www.spimovel.com.br/imovel/casa-terrea-venda-300mil-ate-350mil-2quartos-44m2-parada-inglesa-sao-paulo-sp/4551857/"
-        },
-        {
-          "fonte": "SP Imóvel",
-          "url": "https://www.spimovel.com.br/imovel/casa-terrea-venda-300mil-ate-350mil-2quartos-44m2-parada-inglesa-sao-paulo-sp/4551858/"
-        }
-      ],
-      "dist_cofap": 22.3,
-      "estacao": "Parada Inglesa",
-      "dist_estacao": 0.0,
-      "tipo_estacao": "Metrô",
-      "primeira_vez": "2026-12-13"
-    },
-    {
-      "id": "sp-4551856",
-      "cidade": "São Paulo",
-      "bairro": "Parada Inglesa",
-      "preco": 319900,
-      "quartos": 2,
-      "vagas": null,
-      "area": 48,
-      "tipo": "Térrea",
-      "extras": "SP Imóvel | Casa Térrea, 2 Quartos à Venda, Parada Inglesa, São Paulo, 48 m² por R$ 319.900,00. Confira! Ótima Oportunidade!",
-      "fonte": "SP Imóvel",
-      "url": "https://www.spimovel.com.br/imovel/casa-terrea-venda-300mil-ate-350mil-2quartos-48m2-parada-inglesa-sao-paulo-sp/4551856/",
-      "link_direto": true,
-      "anuncio_data": "2026-12-09",
-      "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/4/Interno/703/Imovel/4551856/E_1-.jpg",
-      "localizacao": "boa",
-      "nota_local": "Bairro consolidado e bem servido.",
-      "ids": [
-        "sp-4551856"
-      ],
-      "outras": [],
-      "dist_cofap": 22.3,
-      "estacao": "Parada Inglesa",
-      "dist_estacao": 0.0,
-      "tipo_estacao": "Metrô",
-      "primeira_vez": "2026-12-13"
     },
     {
       "id": "sp-4581150",
@@ -4471,33 +4361,6 @@
       "primeira_vez": "2026-12-06"
     },
     {
-      "id": "sp-4571582",
-      "cidade": "São Paulo",
-      "bairro": "Parada Inglesa",
-      "preco": 360000,
-      "quartos": 2,
-      "vagas": 1,
-      "area": 68,
-      "tipo": "Térrea",
-      "extras": "SP Imóvel | Casa Térrea, 2 Quartos à Venda, Parada Inglesa, São Paulo, 68 m² por R$ 360.000,00. Confira! Ótima Oportunidade!",
-      "fonte": "SP Imóvel",
-      "url": "https://www.spimovel.com.br/imovel/casa-terrea-venda-350mil-ate-400mil-2quartos-1vaga-68m2-parada-inglesa-sao-paulo-sp/4571582/",
-      "link_direto": true,
-      "anuncio_data": "2026-11-25",
-      "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/4/Interno/1284/Imovel/4571582/E_1-2d19752f2607bef8228ae91f1e542872.jpg",
-      "localizacao": "boa",
-      "nota_local": "Bairro consolidado e bem servido.",
-      "ids": [
-        "sp-4571582"
-      ],
-      "outras": [],
-      "dist_cofap": 22.3,
-      "estacao": "Parada Inglesa",
-      "dist_estacao": 0.0,
-      "tipo_estacao": "Metrô",
-      "primeira_vez": "2026-12-13"
-    },
-    {
       "id": "quinto-895662473",
       "cidade": "São Paulo",
       "bairro": "Parque Cisper",
@@ -4515,7 +4378,6 @@
       "localizacao": "media",
       "nota_local": "Bairro residencial; confirme topografia e entorno.",
       "ids": [
-        "quinto-895662473",
         "quinto-895662473"
       ],
       "outras": [],
@@ -4539,7 +4401,6 @@
       "localizacao": "media",
       "nota_local": "Bairro residencial; confirme topografia e entorno.",
       "ids": [
-        "quinto-895922528",
         "quinto-895922528"
       ],
       "outras": [],
@@ -4721,114 +4582,6 @@
       "primeira_vez": "2026-12-03"
     },
     {
-      "id": "quinto-894823429",
-      "cidade": "São Paulo",
-      "bairro": "Santana",
-      "preco": 330000,
-      "quartos": 2,
-      "vagas": 1,
-      "area": 94,
-      "tipo": "Casa (confirmar tipo)",
-      "extras": "Casa com 2 quartos em Santana para compra.",
-      "fonte": "QuintoAndar",
-      "url": "https://www.quintoandar.com.br/imovel/894823429/comprar",
-      "link_direto": true,
-      "anuncio_data": null,
-      "imagem": "https://www.quintoandar.com.br/img/800x600/original894823429-743.0312757956438IMG4015.jpg",
-      "localizacao": "boa",
-      "nota_local": "Bairro consolidado e bem servido.",
-      "ids": [
-        "quinto-894823429"
-      ],
-      "outras": [],
-      "dist_cofap": 22.3,
-      "estacao": "Santana",
-      "dist_estacao": 0.5,
-      "tipo_estacao": "Metrô",
-      "primeira_vez": "2026-11-03"
-    },
-    {
-      "id": "sp-4402320",
-      "cidade": "São Paulo",
-      "bairro": "Sapopemba",
-      "preco": 320000,
-      "quartos": 2,
-      "vagas": 2,
-      "area": 100,
-      "tipo": "Térrea",
-      "extras": "SP Imóvel | Casa Térrea, 2 Quartos à Venda, Sapopemba, São Paulo, 100 m² por R$ 320.000,00. Confira! Ótima Oportunidade!",
-      "fonte": "SP Imóvel",
-      "url": "https://www.spimovel.com.br/imovel/casa-terrea-venda-300mil-ate-350mil-2quartos-2vagas-100m2-sapopemba-sao-paulo-sp/4402320/",
-      "link_direto": true,
-      "anuncio_data": "2026-09-15",
-      "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/3/Interno/5923/Imovel/4402320/E_1-9e7a88c84831d82b12e49e03ecb6c343.jpg",
-      "localizacao": "atencao",
-      "nota_local": "Região periférica ou com ruas em morro.",
-      "ids": [
-        "sp-4402320"
-      ],
-      "outras": [],
-      "dist_cofap": 6.0,
-      "estacao": "Jardim Planalto",
-      "dist_estacao": 0.3,
-      "tipo_estacao": "Trem",
-      "primeira_vez": "2026-11-29"
-    },
-    {
-      "id": "zl-4585207",
-      "cidade": "São Paulo",
-      "bairro": "São Miguel Paulista",
-      "preco": 60000,
-      "quartos": 5,
-      "vagas": 2,
-      "area": 200,
-      "tipo": "Térrea",
-      "extras": "ZL Imóvel | Casa Térrea, 5 Quartos à Venda, São Miguel Paulista, São Paulo, 200 m² por R$ 60.000,00. Confira! Ótima Oportunidade!",
-      "fonte": "ZL Imóvel",
-      "url": "https://www.zlimovel.com.br/imovel/casa-terrea-venda-rs60000-5quartos-2vagas-200m2-sao-miguel-paulista-zona-leste-sao-paulo-sp/4585207/",
-      "link_direto": true,
-      "anuncio_data": "2026-12-09",
-      "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/3/Interno/10611/Imovel/4585207/E_20261209143307_1e6aa25d-9c12-408d-8c08-c0d3cbda6510.jpg",
-      "localizacao": "media",
-      "nota_local": "Bairro residencial; confirme topografia e entorno.",
-      "ids": [
-        "zl-4585207"
-      ],
-      "outras": [],
-      "dist_cofap": 18.7,
-      "estacao": "Jardim Helena - Vila Mara",
-      "dist_estacao": 1.8,
-      "tipo_estacao": "Trem",
-      "primeira_vez": "2026-12-10"
-    },
-    {
-      "id": "zl-4583975",
-      "cidade": "São Paulo",
-      "bairro": "São Miguel Paulista",
-      "preco": 360000,
-      "quartos": 3,
-      "vagas": 2,
-      "area": 160,
-      "tipo": "Térrea",
-      "extras": "ZL Imóvel | Casa Térrea, 3 Quartos à Venda, São Miguel Paulista, São Paulo, 160 m² por R$ 360.000,00. Confira! Ótima Oportunidade!",
-      "fonte": "ZL Imóvel",
-      "url": "https://www.zlimovel.com.br/imovel/casa-terrea-venda-350mil-ate-400mil-3quartos-2vagas-160m2-sao-miguel-paulista-zona-leste-sao-paulo-sp/4583975/",
-      "link_direto": true,
-      "anuncio_data": "2026-12-08",
-      "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/3/Interno/10608/Imovel/4583975/E_20261208191610_7f8aa7b4-a20e-4407-aa89-27929262dc7e.jpg",
-      "localizacao": "media",
-      "nota_local": "Bairro residencial; confirme topografia e entorno.",
-      "ids": [
-        "zl-4583975"
-      ],
-      "outras": [],
-      "dist_cofap": 18.7,
-      "estacao": "Jardim Helena - Vila Mara",
-      "dist_estacao": 1.8,
-      "tipo_estacao": "Trem",
-      "primeira_vez": "2026-12-13"
-    },
-    {
       "id": "quinto-895712788",
       "cidade": "São Paulo",
       "bairro": "São Rafael",
@@ -4935,27 +4688,31 @@
       "primeira_vez": "2000-01-01"
     },
     {
-      "id": "zl-4542129",
+      "id": "zl-4590179",
       "cidade": "São Paulo",
-      "bairro": "Vila Bertioga",
-      "preco": 350000,
+      "bairro": "Vila Buenos Aires",
+      "preco": 330000,
       "quartos": 2,
-      "vagas": null,
-      "area": 80,
+      "vagas": 1,
+      "area": 100,
       "tipo": "Térrea",
-      "extras": "ZL Imóvel | Casa Térrea, 2 Quartos à Venda, Vila Bertioga, São Paulo, 80 m² por R$ 350.000,00. Confira! Ótima Oportunidade!",
+      "extras": "ZL Imóvel | Casa Térrea, 2 Quartos à Venda, Vila Buenos Aires, São Paulo, 100 m² por R$ 330.000,00. Confira! Ótima Oportunidade!",
       "fonte": "ZL Imóvel",
-      "url": "https://www.zlimovel.com.br/imovel/casa-terrea-venda-300mil-ate-350mil-2quartos-80m2-vila-bertioga-zona-leste-sao-paulo-sp/4542129/",
+      "url": "https://www.zlimovel.com.br/imovel/casa-terrea-venda-300mil-ate-350mil-2quartos-1vaga-100m2-vila-buenos-aires-zona-leste-sao-paulo-sp/4590179/",
       "link_direto": true,
-      "anuncio_data": "2026-10-17",
-      "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/3/Interno/10013/Imovel/4542129/E_1-c105908130502dd5bc0721e6.jpg",
+      "anuncio_data": "2026-12-14",
+      "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/3/Interno/2801/Imovel/4590179/E_20261214154425_whatsapp-image-2026-12-14-at-13.20.46.jpg",
       "localizacao": "media",
       "nota_local": "Bairro residencial; confirme topografia e entorno.",
       "ids": [
-        "zl-4542129"
+        "zl-4590179"
       ],
       "outras": [],
-      "primeira_vez": "2026-12-14"
+      "dist_cofap": 16.7,
+      "estacao": "Engenheiro Goulart",
+      "dist_estacao": 1.2,
+      "tipo_estacao": "Trem",
+      "primeira_vez": "2026-12-15"
     },
     {
       "id": "quinto-895329612",
@@ -5002,7 +4759,6 @@
       "localizacao": "media",
       "nota_local": "Bairro residencial; confirme topografia e entorno.",
       "ids": [
-        "quinto-895564079",
         "quinto-895564079"
       ],
       "outras": [],
@@ -5040,37 +4796,10 @@
       "primeira_vez": "2000-01-01"
     },
     {
-      "id": "quinto-895528464",
-      "cidade": "São Paulo",
-      "bairro": "Vila Granada",
-      "preco": 350000,
-      "quartos": 2,
-      "vagas": 1,
-      "area": 36,
-      "tipo": "Casa (confirmar tipo)",
-      "extras": "",
-      "fonte": "QuintoAndar",
-      "url": "https://www.quintoandar.com.br/imovel/895528464/comprar",
-      "link_direto": true,
-      "anuncio_data": null,
-      "imagem": "https://www.quintoandar.com.br/img/800x600/original895528464-673.76138125044832a25b644-246c-4790-9418-fcc13d7ac759-LEAD3P-df591149-d4b9-4df4-b514-67aa9eb49905.jpg",
-      "localizacao": "media",
-      "nota_local": "Bairro residencial; confirme topografia e entorno.",
-      "ids": [
-        "quinto-895528464"
-      ],
-      "outras": [],
-      "dist_cofap": 14.9,
-      "estacao": "Guilhermina-Esperança",
-      "dist_estacao": 0.7,
-      "tipo_estacao": "Metrô",
-      "primeira_vez": "2026-12-14"
-    },
-    {
       "id": "quinto-895479626",
       "cidade": "São Paulo",
       "bairro": "Vila Heliopolis",
-      "preco": 315000,
+      "preco": 280000,
       "quartos": 2,
       "vagas": 1,
       "area": 42,
@@ -5179,7 +4908,7 @@
       "id": "quinto-895755622",
       "cidade": "São Paulo",
       "bairro": "Vila Mara",
-      "preco": 300000,
+      "preco": 290000,
       "quartos": 2,
       "vagas": 1,
       "area": 125,
@@ -5285,7 +5014,7 @@
       "primeira_vez": "2026-11-24"
     },
     {
-      "id": "zl-4263006",
+      "id": "sp-4263006",
       "cidade": "São Paulo",
       "bairro": "Vila Nhocune",
       "preco": 276000,
@@ -5293,23 +5022,23 @@
       "vagas": 1,
       "area": 45,
       "tipo": "Térrea",
-      "extras": "ZL Imóvel | Casa Térrea, 2 Quartos à Venda, Vila Nhocune, São Paulo, 45 m² por R$ 276.000,00. Confira! Ótima Oportunidade!",
-      "fonte": "ZL Imóvel",
-      "url": "https://www.zlimovel.com.br/imovel/casa-terrea-venda-250mil-ate-300mil-2quartos-1vaga-45m2-vila-nhocune-zona-leste-sao-paulo-sp/4263006/",
+      "extras": "SP Imóvel | Casa Térrea, 2 Quartos à Venda, Vila Nhocune, São Paulo, 45 m² por R$ 276.000,00. Confira! Ótima Oportunidade!",
+      "fonte": "SP Imóvel",
+      "url": "https://www.spimovel.com.br/imovel/casa-terrea-venda-250mil-ate-300mil-2quartos-1vaga-45m2-vila-nhocune-sao-paulo-sp/4263006/",
       "link_direto": true,
       "anuncio_data": "2026-07-24",
       "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/3/Interno/4588/Imovel/4263006/E_1-.jpg",
       "localizacao": "atencao",
       "nota_local": "Região periférica ou com ruas em morro.",
       "ids": [
-        "zl-4263006"
+        "sp-4263006"
       ],
       "outras": [],
       "dist_cofap": 12.5,
       "estacao": "Artur Alvim",
       "dist_estacao": 1.3,
       "tipo_estacao": "Metrô",
-      "primeira_vez": "2026-12-14"
+      "primeira_vez": "2026-12-15"
     },
     {
       "id": "sp-4521321",
@@ -5435,31 +5164,50 @@
       "primeira_vez": "2026-12-07"
     },
     {
-      "id": "zl-3975765",
+      "id": "quinto-894995682",
       "cidade": "São Paulo",
-      "bairro": "Vila Prudente",
-      "preco": 350000,
-      "quartos": 2,
+      "bairro": "Vila Primavera",
+      "preco": 356000,
+      "quartos": 3,
       "vagas": 1,
-      "area": 156,
-      "tipo": "Térrea",
-      "extras": "ZL Imóvel | Casa Térrea, 2 Quartos à Venda, Vila Prudente, São Paulo, 156 m² por R$ 350.000,00. Confira! Ótima Oportunidade!",
-      "fonte": "ZL Imóvel",
-      "url": "https://www.zlimovel.com.br/imovel/casa-terrea-venda-300mil-ate-350mil-2quartos-1vaga-156m2-vila-prudente-zona-leste-sao-paulo-sp/3975765/",
+      "area": 160,
+      "tipo": "Casa (confirmar tipo)",
+      "extras": "Casa mobiliada com 3 quartos à venda.",
+      "fonte": "QuintoAndar",
+      "url": "https://www.quintoandar.com.br/imovel/894995682/comprar",
       "link_direto": true,
-      "anuncio_data": "2026-09-11",
-      "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/3/Interno/9215/Imovel/3975765/E_1-2024102212142837.jpg",
-      "localizacao": "boa",
-      "nota_local": "Bairro consolidado e bem servido.",
+      "anuncio_data": null,
+      "imagem": "https://www.quintoandar.com.br/img/800x600/original894995682-544.8305297536272db4bdbbb-be3a-4a89-9811-77b530bdb4c7-LEAD3P-ad2cdad3-651f-4862-8bb0-d21018f95528.jpeg",
+      "localizacao": "media",
+      "nota_local": "Bairro residencial; confirme topografia e entorno.",
       "ids": [
-        "zl-3975765"
+        "quinto-894995682"
       ],
       "outras": [],
-      "dist_cofap": 12.3,
-      "estacao": "Vila Prudente",
-      "dist_estacao": 0.1,
-      "tipo_estacao": "Metrô",
-      "primeira_vez": "2026-12-14"
+      "primeira_vez": "2026-12-15"
+    },
+    {
+      "id": "zl-4447939",
+      "cidade": "São Paulo",
+      "bairro": "Vila Rica",
+      "preco": 350000,
+      "quartos": 2,
+      "vagas": 2,
+      "area": 120,
+      "tipo": "Térrea",
+      "extras": "ZL Imóvel | Casa Térrea, 2 Quartos à Venda, Vila Rica (Zona Leste), São Paulo, 120 m² por R$ 350.000,00. Confira! Ótima Oportunidade!",
+      "fonte": "ZL Imóvel",
+      "url": "https://www.zlimovel.com.br/imovel/casa-terrea-venda-300mil-ate-350mil-2quartos-2vagas-120m2-vila-rica-zona-leste-sao-paulo-sp/4447939/",
+      "link_direto": true,
+      "anuncio_data": "2026-10-21",
+      "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/3/Interno/2032/Imovel/4447939/E_20260611214853_640810f4-0bd0-4cd3-978b-f91f570705e8.jpg",
+      "localizacao": "atencao",
+      "nota_local": "Região periférica ou com ruas em morro.",
+      "ids": [
+        "zl-4447939"
+      ],
+      "outras": [],
+      "primeira_vez": "2026-12-15"
     },
     {
       "id": "quinto-895510199",
@@ -5533,29 +5281,6 @@
       ],
       "outras": [],
       "primeira_vez": "2026-12-08"
-    },
-    {
-      "id": "sp-4536433",
-      "cidade": "São Paulo",
-      "bairro": "Vila São Nicolau",
-      "preco": 220000,
-      "quartos": 4,
-      "vagas": 2,
-      "area": 195,
-      "tipo": "Térrea",
-      "extras": "SP Imóvel | Casa Térrea, 4 Quartos à Venda, Vila São Nicolau, São Paulo, 195 m² por R$ 220.000,00. Confira! Ótima Oportunidade!",
-      "fonte": "SP Imóvel",
-      "url": "https://www.spimovel.com.br/imovel/casa-terrea-venda-210mil-ate-250mil-4quartos-2vagas-195m2-vila-sao-nicolau-sao-paulo-sp/4536433/",
-      "link_direto": true,
-      "anuncio_data": "2026-12-13",
-      "imagem": "https://d31hw7dq38n1ek.cloudfront.net/Imagens/3/Interno/8561/Imovel/4536433/E_1-anuncioimg.jpg",
-      "localizacao": "media",
-      "nota_local": "Bairro residencial; confirme topografia e entorno.",
-      "ids": [
-        "sp-4536433"
-      ],
-      "outras": [],
-      "primeira_vez": "2026-12-13"
     },
     {
       "id": "quinto-895633357",
